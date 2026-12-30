@@ -54,7 +54,7 @@ function App() {
         animate={{ y: 0 }}
         className="glass-card sticky top-4 mx-4 mt-4 p-4 z-50"
       >
-        <div className="max-w-7xl mx-auto flex items-center justify-between">
+        <div className="max-w-7xl mx-auto flex flex-wrap gap-4 lg:flex-nowrap items-center justify-between">
           <div className="flex items-center gap-3">
             <Store className="w-8 h-8 text-crypto-purple" />
             <h1 className="text-2xl font-bold bg-gradient-to-r from-crypto-purple to-crypto-cyan bg-clip-text text-transparent">
@@ -62,7 +62,7 @@ function App() {
             </h1>
           </div>
 
-          <div className="flex-1 max-w-xl mx-8">
+          <div className="order-last lg:order-none w-full lg:flex-1 max-w-xl mx-0 lg:mx-8 min-w-0">
             <div className="relative">
               <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-gray-400" />
               <input
@@ -106,9 +106,9 @@ function App() {
             Decentralized Commerce
           </h2>
           <p className="text-gray-300 text-lg mb-6">
-            Shop securely with cryptocurrency. No intermediaries, full control.
+            Explore a sample storefront. No real purchases, accounts or payments.
           </p>
-          <div className="flex justify-center gap-8">
+          <div className="flex flex-wrap justify-center gap-4 sm:gap-8">
             <div className="flex items-center gap-2">
               <Shield className="w-5 h-5 text-crypto-purple" />
               <span className="text-sm">Secure</span>
@@ -181,7 +181,7 @@ function App() {
             onRemove={removeFromCart}
             onCheckout={() => {
               if (walletAddress) {
-                alert('Processing payment...')
+                alert('Demo checkout only. No payment was made.')
               } else {
                 alert('Please connect wallet first')
               }
