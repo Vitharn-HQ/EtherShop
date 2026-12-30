@@ -1,3 +1,7 @@
+> **Lab demonstration — not production.** Sample storefront; no real checkout or payment processing. API-dependent demonstration: frontend uses its own backend for populated features. Not an offline product. Original conceptual claims and benchmark figures below are unverified. [Engineering audit and limitations](docs/LABS_AUDIT.md).
+
+**Frontend local preview:** `cd code/frontend && npm install && npm run dev` (sample data only).
+
 # EtherShop - Decentralized E-Commerce Platform
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)

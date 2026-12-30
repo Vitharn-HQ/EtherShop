@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { ShoppingCart, Ethereum } from 'lucide-react'
+import { ShoppingCart, Coins } from 'lucide-react'
 
 const ProductCard = ({ product, onAddToCart }) => {
   return (
@@ -23,7 +23,7 @@ const ProductCard = ({ product, onAddToCart }) => {
         
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-2">
-            <Ethereum className="w-4 h-4 text-crypto-purple" />
+            <Coins className="w-4 h-4 text-crypto-purple" />
             <span className="font-bold text-crypto-purple">{product.price} ETH</span>
           </div>
           

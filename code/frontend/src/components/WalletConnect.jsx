@@ -6,22 +6,10 @@ const WalletConnect = ({ onConnect }) => {
   const [isConnected, setIsConnected] = useState(false)
   const [address, setAddress] = useState('')
 
-  const connectWallet = async () => {
-    try {
-      if (window.ethereum) {
-        const accounts = await window.ethereum.request({
-          method: 'eth_requestAccounts'
-        })
-        const account = accounts[0]
-        setAddress(`${account.slice(0, 6)}...${account.slice(-4)}`)
-        setIsConnected(true)
-        onConnect(account)
-      } else {
-        alert('Please install MetaMask or another Web3 wallet')
-      }
-    } catch (error) {
-      console.error('Error connecting wallet:', error)
-    }
+  const connectWallet = () => {
+    setAddress('Demo wallet');
+    setIsConnected(true);
+    onConnect('demo-wallet');
   }
 
   return (
@@ -36,7 +24,7 @@ const WalletConnect = ({ onConnect }) => {
       }`}
     >
       <Wallet className="w-5 h-5" />
-      {isConnected ? address : 'Connect Wallet'}
+      {isConnected ? address : 'Connect demo wallet'}
     </motion.button>
   )
 }

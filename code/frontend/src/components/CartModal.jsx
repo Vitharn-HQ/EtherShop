@@ -1,5 +1,5 @@
 import { motion, AnimatePresence } from 'framer-motion'
-import { X, ShoppingBag, Ethereum, Trash2 } from 'lucide-react'
+import { X, ShoppingBag, Coins, Trash2 } from 'lucide-react'
 
 const CartModal = ({ cart, total, onClose, onRemove, onCheckout, walletConnected }) => {
   return (
@@ -52,7 +52,7 @@ const CartModal = ({ cart, total, onClose, onRemove, onCheckout, walletConnected
                   <div className="flex-1">
                     <h4 className="font-semibold">{item.name}</h4>
                     <div className="flex items-center gap-1 text-sm text-crypto-purple">
-                      <Ethereum className="w-3 h-3" />
+                      <Coins className="w-3 h-3" />
                       {item.price} ETH
                     </div>
                   </div>
@@ -75,7 +75,7 @@ const CartModal = ({ cart, total, onClose, onRemove, onCheckout, walletConnected
             <div className="flex items-center justify-between text-lg">
               <span className="font-semibold">Total</span>
               <div className="flex items-center gap-2">
-                <Ethereum className="w-5 h-5 text-crypto-purple" />
+                <Coins className="w-5 h-5 text-crypto-purple" />
                 <span className="font-bold text-crypto-purple">{total.toFixed(4)} ETH</span>
               </div>
             </div>
